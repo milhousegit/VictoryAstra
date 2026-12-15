@@ -1,7 +1,6 @@
 # ASTRA VI
 
-Launcher per Windows (Rust, egui) per i port di GTA VI (titolo `7952987A`).
-Non contiene il gioco, port o DLL NVIDIA: avvia port esterni scaricati dalle loro release pubbliche.
+ASTRA VI è un launcher per Windows che permette di giocare su PC al titolo per Xbox Series, scaricare mod e tenere traccia degli achievement.
 
 ## Installazione
 
