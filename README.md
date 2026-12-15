@@ -1,28 +1,39 @@
 # ASTRA VI
 
-ASTRA VI è un launcher per Windows che permette di giocare su PC al titolo per Xbox Series, scaricare mod e tenere traccia degli achievement.
+ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, downloading mods, and tracking achievements.
 
-## Installazione
+[Download ASTRA VI for Windows x64](https://github.com/milhousegit/VictoryAstra/releases/latest)
 
-1. Scarica lo zip dalla pagina **Releases** (o il repo) ed estrai la cartella dove vuoi,
-   comodo accanto ai file del gioco.
-2. Apri `AstraVI.exe`. Il primo avvio ha tre passi:
-   1. **Cartella del gioco** — quella con `game_scarlett_master.exe`.
-   2. **DLL NVIDIA** (DLSS, Streamline) — dalle pagine ufficiali
-      [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline/releases) e
-      [NVIDIA/DLSS](https://github.com/NVIDIA/DLSS). Il launcher verifica la firma NVIDIA
-      e le copia nel port. Facoltativo se il port le include.
-   3. **Port** — scegline uno e premi Installa.
-3. Il launcher compila il ponte achievement (avanzamento nel tasto GIOCA), poi GIOCA avvia il port.
+## Screenshots
 
-Dettagli in [`LEGGIMI.txt`](LEGGIMI.txt) e [`AGENT.md`](AGENT.md).
+### Home
 
-## Requisiti
+![ASTRA VI home with play time and achievement progress](docs/screenshots/home.png)
 
-- Windows 10/11 x64.
-- Per il ponte achievement (facoltativo): Rust (`cargo`) e `git`.
+### Ports
 
-## Licenze
+![ASTRA VI port browser with compatibility and performance details](docs/screenshots/ports.png)
 
-Font Anton e Bebas Neue: SIL Open Font License (`licenze/`).
-Logo del gioco e notizie non sono inclusi: il launcher li scarica al primo avvio.
+### Settings
+
+![ASTRA VI settings for play time, shortcuts, and language](docs/screenshots/settings.png)
+
+## Setup
+
+1. Download and extract `ASTRA-VI-win-x64.zip`, then open `AstraVI.exe`.
+2. Select the folder containing `game_scarlett_master.exe`.
+3. If your port needs NVIDIA DLLs for DLSS or Streamline, download them and select their folder. ASTRA VI checks NVIDIA’s signatures before copying the DLLs to the port. [NVIDIA Streamline](https://github.com/NVIDIA-RTX/Streamline/releases) · [NVIDIA DLSS](https://github.com/NVIDIA/DLSS)
+4. Choose a port and select **Install**. The **Play** button shows the progress of the optional achievement bridge build. Once setup is complete, select **Play** to launch the port.
+
+More details are available in the Italian documentation. [User guide](LEGGIMI.txt) · [Launcher notes](AGENT.md)
+
+ASTRA VI downloads the game logo and news on first launch.
+
+## Requirements
+
+- Windows 10 or 11 (x64).
+- Rust (`cargo`) and Git for the optional achievement bridge.
+
+## Licenses
+
+Anton and Bebas Neue are distributed under the SIL Open Font License. [Font licenses](licenze/)
