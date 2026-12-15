@@ -1,0 +1,37 @@
+ASTRA VI - launcher per i port di GTA VI (titolo 7952987A) su Windows
+=====================================================================
+
+INSTALLAZIONE
+1. Estrai la cartella del launcher dove vuoi; comodo accanto ai file del gioco
+   (la cartella con game_scarlett_master.exe): cosi' il launcher la trova da solo.
+2. Apri AstraVI.exe.
+3. Il primo avvio ha tre passi:
+   1) CARTELLA DEL GIOCO: quella con game_scarlett_master.exe.
+   2) DLL NVIDIA (DLSS e Streamline): i tasti aprono le pagine ufficiali NVIDIA su GitHub
+      (github.com/NVIDIA-RTX/Streamline e github.com/NVIDIA/DLSS). Scarica, estrai e scegli
+      la cartella: il launcher controlla la firma NVIDIA e copia le DLL nel port.
+      Si puo' saltare se il port le include gia'.
+   3) PORT: scegline uno (per esempio VODKA) e premi Installa; lo scarica dalla sua
+      release pubblica su GitHub. Poi FINE.
+4. Il launcher compila il ponte achievement: l'avanzamento e' nel tasto GIOCA.
+   Finito, GIOCA avvia il port.
+
+COSA FA
+- Avvia il port scelto con le sue impostazioni (Impostazioni > Principali / Avanzate).
+- PC Setup: controlla scheda video, driver, file di paging, programmi che disturbano;
+  per VODKA puo' installare il runtime Reflex 2 Frame Warp (verifica SHA-256 e firma NVIDIA).
+- Ore di gioco (senza il caricamento degli shader), tempo pregresso, azzeramento.
+- Achievement, notizie, mod di PortWatch, 6 lingue, controller.
+
+COSA NON CONTIENE
+- Il gioco, i port, le DLL NVIDIA: il gioco va indicato, le DLL si scaricano da NVIDIA,
+  i port dalla pagina Port.
+- Logo del gioco e immagini delle notizie: il launcher li scarica da se' al primo avvio.
+- Il ponte achievement (facoltativo) richiede Rust (cargo) e git installati.
+
+DATI
+- Tutto quello che il launcher scrive sta in data\ (config, ore, log, copie di sicurezza)
+  e .layers\ (port installati). Per disinstallare basta cancellare la cartella del launcher.
+
+LICENZE
+Font Anton e Bebas Neue: SIL Open Font License (vedi licenze\).

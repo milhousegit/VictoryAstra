@@ -1,0 +1,7 @@
+# Dati creati dal launcher in uso (mai nel repo)
+data/*
+!data/achievements-catalog.json
+.layers/
+.local/
+mods/
+*.log
