@@ -59,6 +59,9 @@ Il motore (`engine` in `config.json`) è solo quello scelto: una `victory.exe` t
 
 - **Port**: elenco dai dati pubblici di PortWatch, installa / aggiorna / scollega, tasto per
   il launcher originale di VODKA.
+- **Mod**: le release supportate si scaricano dagli autori con verifica SHA-256. Gli archivi e
+  le preferenze per port restano in `mods\.astra-library\`. Il launcher registra i file che ha
+  copiato in `.astra-mods\` nella cartella del port e conserva i file preesistenti.
 - **Impostazioni**: voci del port in uso (per VODKA `launcher-config.json` e `settings.ini`,
   compreso Reflex 2 Frame Warp), PC Setup (controlli del PC; per VODKA può installare il
   runtime `nvngx_latewarp.dll` verificando SHA-256 e firma NVIDIA), scheda Launcher

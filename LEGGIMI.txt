@@ -23,6 +23,19 @@ COSA FA
 - Ore di gioco (senza il caricamento degli shader), tempo pregresso, azzeramento.
 - Achievement, notizie, mod di PortWatch, 6 lingue, controller.
 
+MOD
+- Apri Mod > Installazione da Astra, seleziona un port compatibile e premi Installa.
+  Astra scarica la release dell'autore, verifica SHA-256 e copia i file della mod.
+- Disattiva rimuove i file che Astra ha installato e che non sono stati modificati.
+  La mod resta in libreria. Astra ricorda le preferenze per ciascun port.
+- La scheda mostra quando serve una versione specifica del port o una dipendenza.
+  Per le altre mod di PortWatch puoi aprire la release dell'autore.
+
+SALVATAGGI
+- In Impostazioni > Salvataggi puoi importare archivi compatibili e fare un backup.
+- La scheda Xbox scarica a richiesta lo strumento per esportare i tuoi salvataggi.
+- La scheda PlayStation contiene le istruzioni per il trasferimento ufficiale da PS5.
+
 COSA NON CONTIENE
 - Il gioco, i port, le DLL NVIDIA: il gioco va indicato, le DLL si scaricano da NVIDIA,
   i port dalla pagina Port.
@@ -31,7 +44,10 @@ COSA NON CONTIENE
 
 DATI
 - Tutto quello che il launcher scrive sta in data\ (config, ore, log, copie di sicurezza)
-  e .layers\ (port installati). Per disinstallare basta cancellare la cartella del launcher.
+  .layers\ (port installati), .local\ (profilo) e mods\ (libreria e preferenze).
+- Per aggiornare, chiudi ASTRA VI e copia il contenuto della cartella AstraVI
+  inclusa nello ZIP nella cartella attuale del launcher.
+  Conserva le cartelle con i dati gia' presenti nella tua installazione.
 
 LICENZE
 Font Anton e Bebas Neue: SIL Open Font License (vedi licenze\).
