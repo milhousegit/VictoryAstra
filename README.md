@@ -23,23 +23,40 @@ ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, download
 1. Download and extract `ASTRA-VI-win-x64.zip`, then open `AstraVI.exe`.
 2. Select the folder containing `game_scarlett_master.exe`.
 3. If your port needs NVIDIA DLLs for DLSS or Streamline, download them and select their folder. ASTRA VI checks NVIDIA’s signatures before copying the DLLs to the port. [NVIDIA Streamline](https://github.com/NVIDIA-RTX/Streamline/releases) · [NVIDIA DLSS](https://github.com/NVIDIA/DLSS)
-4. Choose a port and select **Install**. The **Play** button shows the progress of the optional achievement bridge build. Once setup is complete, select **Play** to launch the port.
+4. Choose a port (VODKA recommended) and select **Install**. With VODKA, Astra also downloads FasterMP for online play, switched off. The **Play** button shows the progress of the optional achievement bridge build. Once setup is complete, select **Play** to launch the port.
 
 More details are available in the Italian documentation. [User guide](LEGGIMI.txt) · [Launcher notes](AGENT.md)
 
 ASTRA VI downloads the game logo and news on first launch.
 
+## Ports
+
+**Port** lists the ports that work with the Astra mods: **VODKA** (recommended) and **LarpCity**.
+
 ## Mods
 
-Open **Mods → Install with Astra** with a supported port selected. **Install** downloads the author's release from GitHub, checks its SHA-256, and copies the files into the port's mod folder. **Disable** removes files installed by Astra if they are still unmodified. Downloaded packages stay in the local library.
+Open **Mods** with VODKA selected. Each confirmed mod has its own card. **Install** downloads the author's release, checks its SHA-256 and copies the files into the port; a mod that needs a loader installs it first. **Disable** removes files installed by Astra if they are still unmodified, and removes the loader when no other mod uses it. Astra checks each author's latest release once per start and offers **Update to vX** when a new one is out.
 
-| Mod | Supported port versions | Requirements |
+| Mod | What it does | Installed with |
 | --- | --- | --- |
-| VI Trainer 1.0.0 | VODKA 0.7.1–0.7.6 | Game build 1.0.2.1 |
-| Vice Restoration 1.0.0 | VODKA 0.7.5, Larp 1.3.0 | Game build 1.0.2.1, F4 menu and ViceHook |
-| Lucia Morph 0.8.1 | VODKA 0.7.5–0.7.6 | Game build 1.0.2.1 and ViceHook |
+| Dispatch Life 4.3.0 | Jobs, car showrooms and a personal garage | |
+| Palmshift 0.1.1 | Buy cars from the phone, delivered | VISE 0.7.1 (script extender) |
+| Bank Balance Editor 0.1.10 | Unlocked, editable bank balance | VIper 0.3.12 (loader) |
+| Homestead 0.2.0-rc.14 | Buy and customise properties | the author's setup: **Open Homestead setup**, pick your `vodka.exe` |
+| Real Brands 1.0.1 | Real brands on shops and signs | manual: **Download from site**, then **Install from file** |
 
-When you switch ports, Astra applies compatible packages and remembers which mods you enabled or disabled for each port. The rest of the PortWatch catalog links to the authors' releases. Vice Restoration installs the add-on and its required data files. The optional theme is available from the author.
+Homestead wants VODKA's data folder outside the game folder. Real Brands is hosted on a site that blocks automatic downloads, so Astra installs the file you downloaded and checks its file names.
+
+## Online (FasterMP)
+
+When ASTRA VI installs VODKA it also downloads the latest [FasterMP](https://github.com/traidy2222/FasterMP) release (`sixm.dll`, `sixm_host.dll`, checked against the release's `SHA256SUMS.txt`). It starts switched off.
+
+- **SINGLE PLAYER** (under **Play**): your normal story save, with your mods and achievements.
+- **ONLINE · FASTERMP**: free roam multiplayer. Astra moves the FasterMP DLLs into `mods`, takes the single-player mods out of the port and hides achievements (play time still counts). In game, F8 opens the server list. Switching back to **SINGLE PLAYER** restores your mods.
+
+FasterMP keeps its own free-roam slots and does not touch your story saves. To host, run the FasterMP server package from its release page.
+
+## Update
 
 To update an existing installation, close ASTRA VI and copy the contents of the ZIP's `AstraVI` folder into your current launcher folder. The ZIP contains the launcher, artwork, documentation and achievement catalog. Your existing settings, play time, saves, ports and downloaded mods stay in their folders.
 
@@ -50,6 +67,6 @@ To update an existing installation, close ASTRA VI and copy the contents of the 
 
 ## Licenses
 
-The launcher is distributed under GPL-3.0-or-later. The matching Rust source archive is attached to release v0.3.0. [Launcher license](LICENSE)
+The launcher is distributed under GPL-3.0-or-later. The matching Rust source archive is attached to each release. [Launcher license](LICENSE)
 
 Anton and Bebas Neue are distributed under the SIL Open Font License. [Font licenses](licenze/)

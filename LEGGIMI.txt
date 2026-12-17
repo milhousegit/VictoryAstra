@@ -11,8 +11,8 @@ INSTALLAZIONE
       (github.com/NVIDIA-RTX/Streamline e github.com/NVIDIA/DLSS). Scarica, estrai e scegli
       la cartella: il launcher controlla la firma NVIDIA e copia le DLL nel port.
       Si puo' saltare se il port le include gia'.
-   3) PORT: scegline uno (per esempio VODKA) e premi Installa; lo scarica dalla sua
-      release pubblica su GitHub. Poi FINE.
+   3) PORT: scegline uno (consigliato VODKA) e premi Installa; lo scarica dalla sua
+      release pubblica su GitHub (con VODKA arriva anche FasterMP, spento). Poi FINE.
 4. Il launcher compila il ponte achievement: l'avanzamento e' nel tasto GIOCA.
    Finito, GIOCA avvia il port.
 
@@ -21,15 +21,36 @@ COSA FA
 - PC Setup: controlla scheda video, driver, file di paging, programmi che disturbano;
   per VODKA puo' installare il runtime Reflex 2 Frame Warp (verifica SHA-256 e firma NVIDIA).
 - Ore di gioco (senza il caricamento degli shader), tempo pregresso, azzeramento.
-- Achievement, notizie, mod di PortWatch, 6 lingue, controller.
+- Achievement, notizie, mod confermate con aggiornamenti, 6 lingue, controller.
+
+PORT
+- La pagina Port mostra solo i port compatibili con le mod di Astra: VODKA (consigliato)
+  e LarpCity.
 
 MOD
-- Apri Mod > Installazione da Astra, seleziona un port compatibile e premi Installa.
-  Astra scarica la release dell'autore, verifica SHA-256 e copia i file della mod.
-- Disattiva rimuove i file che Astra ha installato e che non sono stati modificati.
-  La mod resta in libreria. Astra ricorda le preferenze per ciascun port.
-- La scheda mostra quando serve una versione specifica del port o una dipendenza.
-  Per le altre mod di PortWatch puoi aprire la release dell'autore.
+- Apri Mod con VODKA selezionato: una scheda per ogni mod confermata.
+  Installa scarica la release dell'autore, verifica SHA-256 e copia i file nel port;
+  se la mod richiede un caricatore lo installa prima.
+  - Dispatch Life: lavori, concessionarie, garage personale.
+  - Palmshift: auto dal telefono (installa anche VISE, script extender).
+  - Bank Balance Editor: saldo in banca modificabile (installa anche VIper).
+  - Homestead: proprieta'. Dopo l'installazione premi "Apri setup Homestead" e
+    scegli il tuo vodka.exe. Vuole i dati di VODKA fuori dalla cartella del gioco.
+  - Real Brands: il sito blocca i download automatici. "Scarica dal sito", poi
+    "Installa dal file": Astra controlla i nomi dei file e lo installa.
+- Disattiva rimuove i file che Astra ha installato e che non sono stati modificati,
+  e il caricatore se nessun'altra mod lo usa. La mod resta in libreria.
+- A ogni avvio Astra controlla l'ultima release di ogni autore: "Aggiorna a vX".
+
+ONLINE (FASTERMP)
+- Con VODKA il launcher scarica anche l'ultima release di FasterMP (sixm.dll,
+  sixm_host.dll, SHA-256 controllati), spenta.
+- Sotto GIOCA: SINGLE PLAYER = la tua partita, con mod e achievement.
+  ONLINE - FASTERMP = free roam multiplayer: le DLL di FasterMP vanno in mods, le mod
+  single player escono dal port, gli achievement sono nascosti (le ore contano). F8 apre la
+  lista dei server. Tornando a SINGLE PLAYER le mod si rimettono.
+- FasterMP usa slot suoi per la free roam e non tocca i salvataggi della storia.
+  Per ospitare una partita usa il pacchetto server dalla pagina release di FasterMP.
 
 SALVATAGGI
 - In Impostazioni > Salvataggi puoi importare archivi compatibili e fare un backup.
