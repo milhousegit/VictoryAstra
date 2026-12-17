@@ -24,8 +24,8 @@ COSA FA
 - Achievement, notizie, mod confermate con aggiornamenti, 6 lingue, controller.
 
 PORT
-- La pagina Port mostra solo i port compatibili con le mod di Astra: VODKA (consigliato)
-  e LarpCity.
+- La pagina Port mostra tre port: VODKA (consigliato, quello delle mod), LarpCity
+  e larp-more-better (si avvia con il suo Desktop Launcher).
 
 MOD
 - Apri Mod con VODKA selezionato: una scheda per ogni mod confermata.
@@ -34,12 +34,13 @@ MOD
   - Dispatch Life: lavori, concessionarie, garage personale.
   - Palmshift: auto dal telefono (installa anche VISE, script extender).
   - Bank Balance Editor: saldo in banca modificabile (installa anche VIper).
-  - Homestead: proprieta'. Dopo l'installazione premi "Apri setup Homestead" e
-    scegli il tuo vodka.exe. Vuole i dati di VODKA fuori dalla cartella del gioco.
+  - Homestead: proprieta'. Astra fa da se' i passi del suo setup per il tuo VODKA;
+    acquisti, case e salvataggi non si toccano. Vuole i dati di VODKA fuori dalla
+    cartella del gioco; prima avvia il gioco una volta con VODKA.
   - Real Brands: il sito blocca i download automatici. "Scarica dal sito", poi
     "Installa dal file": Astra controlla i nomi dei file e lo installa.
-- Disattiva rimuove i file che Astra ha installato e che non sono stati modificati,
-  e il caricatore se nessun'altra mod lo usa. La mod resta in libreria.
+- Disinstalla rimuove i file che Astra ha installato (se non modificati) e il pacchetto
+  scaricato, e il caricatore se nessun'altra mod lo usa.
 - A ogni avvio Astra controlla l'ultima release di ogni autore: "Aggiorna a vX".
 
 ONLINE (FASTERMP)

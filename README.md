@@ -31,21 +31,21 @@ ASTRA VI downloads the game logo and news on first launch.
 
 ## Ports
 
-**Port** lists the ports that work with the Astra mods: **VODKA** (recommended) and **LarpCity**.
+**Port** lists three ports: **VODKA** (recommended, the one the mods are for), **LarpCity** and **larp-more-better** (started with its own Desktop Launcher).
 
 ## Mods
 
-Open **Mods** with VODKA selected. Each confirmed mod has its own card. **Install** downloads the author's release, checks its SHA-256 and copies the files into the port; a mod that needs a loader installs it first. **Disable** removes files installed by Astra if they are still unmodified, and removes the loader when no other mod uses it. Astra checks each author's latest release once per start and offers **Update to vX** when a new one is out.
+Open **Mods** with VODKA selected. Each confirmed mod has its own card. **Install** downloads the author's release, checks its SHA-256 and copies the files into the port; a mod that needs a loader installs it first. **Uninstall** removes the files Astra installed (if still unmodified) and the downloaded package, and removes the loader when no other mod uses it. Astra checks each author's latest release once per start and offers **Update to vX** when a new one is out.
 
 | Mod | What it does | Installed with |
 | --- | --- | --- |
 | Dispatch Life 4.3.0 | Jobs, car showrooms and a personal garage | |
 | Palmshift 0.1.1 | Buy cars from the phone, delivered | VISE 0.7.1 (script extender) |
 | Bank Balance Editor 0.1.10 | Unlocked, editable bank balance | VIper 0.3.12 (loader) |
-| Homestead 0.2.0-rc.14 | Buy and customise properties | the author's setup: **Open Homestead setup**, pick your `vodka.exe` |
+| Homestead 0.2.0-rc.14 | Buy and customise properties | set up by Astra, no setup app needed |
 | Real Brands 1.0.1 | Real brands on shops and signs | manual: **Download from site**, then **Install from file** |
 
-Homestead wants VODKA's data folder outside the game folder. Real Brands is hosted on a site that blocks automatic downloads, so Astra installs the file you downloaded and checks its file names.
+Astra does the Homestead setup steps itself for your VODKA (program and pictures in `%LOCALAPPDATA%\Homestead`, startup file in `mods`). Purchases, homes and saves are never touched, also when you uninstall it. Homestead wants VODKA's data folder outside the game folder; start the game once with VODKA before installing it. Real Brands is hosted on a site that blocks automatic downloads, so Astra installs the file you downloaded and checks its file names.
 
 ## Online (FasterMP)
 
