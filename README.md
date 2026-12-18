@@ -31,7 +31,7 @@ ASTRA VI downloads the game logo and news on first launch.
 
 ## Ports
 
-**Port** lists three ports: **VODKA** (recommended, the one the mods are for), **LarpCity** and **larp-more-better** (started with its own Desktop Launcher).
+**Port** lists three ports: **VODKA** (recommended, the one the mods are for), **LarpCity** and **larp-more-better**. All ports share one saves folder (VODKA's data folder): Astra links each port's `saves` there before it starts, and a port's own earlier saves are kept in its `save-backups`. larp-more-better opens its Desktop Launcher the first time, to pick settings; after that **Play** starts the game directly, borderless fullscreen, with the achievement bridge (rebuilt for every new version). **Suo launcher** on the Port page opens the Desktop Launcher again.
 
 ## Mods
 

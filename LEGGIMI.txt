@@ -25,7 +25,13 @@ COSA FA
 
 PORT
 - La pagina Port mostra tre port: VODKA (consigliato, quello delle mod), LarpCity
-  e larp-more-better (si avvia con il suo Desktop Launcher).
+  e larp-more-better. Tutti i port usano gli stessi salvataggi (la cartella dati di
+  VODKA): prima di avviarli Astra collega la loro cartella saves; quelli che un port
+  aveva da solo restano nel suo save-backups.
+- larp-more-better: la prima volta si apre il suo Desktop Launcher per le impostazioni;
+  poi GIOCA avvia il gioco diretto, schermo intero senza bordi, con gli achievement
+  (il ponte si ricompila a ogni versione nuova). "Suo launcher" nella pagina Port lo
+  riapre.
 
 MOD
 - Apri Mod con VODKA selezionato: una scheda per ogni mod confermata.
