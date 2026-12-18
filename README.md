@@ -23,7 +23,7 @@ ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, download
 1. Download and extract `ASTRA-VI-win-x64.zip`, then open `AstraVI.exe`.
 2. Select the folder containing `game_scarlett_master.exe`.
 3. If your port needs NVIDIA DLLs for DLSS or Streamline, download them and select their folder. ASTRA VI checks NVIDIA’s signatures before copying the DLLs to the port. [NVIDIA Streamline](https://github.com/NVIDIA-RTX/Streamline/releases) · [NVIDIA DLSS](https://github.com/NVIDIA/DLSS)
-4. Choose a port (VODKA recommended) and select **Install**. With VODKA, Astra also downloads FasterMP for online play, switched off. The **Play** button shows the progress of the optional achievement bridge build. Once setup is complete, select **Play** to launch the port.
+4. Choose a port (VODKA recommended) and select **Install**. With VODKA, LarpCity or larp-more-better, Astra also downloads FasterMP for online play, switched off. The **Play** button shows the progress of the optional achievement bridge build. Once setup is complete, select **Play** to launch the port.
 
 More details are available in the Italian documentation. [User guide](LEGGIMI.txt) · [Launcher notes](AGENT.md)
 
@@ -31,25 +31,25 @@ ASTRA VI downloads the game logo and news on first launch.
 
 ## Ports
 
-**Port** lists three ports: **VODKA** (recommended, the one the mods are for), **LarpCity** and **larp-more-better**. All ports share one saves folder (VODKA's data folder): Astra links each port's `saves` there before it starts, and a port's own earlier saves are kept in its `save-backups`. larp-more-better opens its Desktop Launcher the first time, to pick settings; after that **Play** starts the game directly, borderless fullscreen, with the achievement bridge (rebuilt for every new version). **Suo launcher** on the Port page opens the Desktop Launcher again.
+**Port** lists three ports: **VODKA** (recommended, every mod works there), **LarpCity** and **larp-more-better**. All ports share one saves folder (VODKA's data folder): Astra links each port's `saves` there before it starts, and a port's own earlier saves are kept in its `save-backups`. larp-more-better opens its Desktop Launcher the first time, to pick settings; after that **Play** starts the game directly, borderless fullscreen, with the achievement bridge (rebuilt for every new version). **Suo launcher** on the Port page opens the Desktop Launcher again.
 
 ## Mods
 
-Open **Mods** with VODKA selected. Each confirmed mod has its own card. **Install** downloads the author's release, checks its SHA-256 and copies the files into the port; a mod that needs a loader installs it first. **Uninstall** removes the files Astra installed (if still unmodified) and the downloaded package, and removes the loader when no other mod uses it. Astra checks each author's latest release once per start and offers **Update to vX** when a new one is out.
+Open **Mods** with the port you play. Each confirmed mod has its own card, for the selected port; a mod that does not work on that port says so. **Install** downloads the author's release, checks its SHA-256 and copies the files into the port; a mod that needs a loader installs it first. **Uninstall** removes the files Astra installed (if still unmodified) and the downloaded package, and removes the loader when no other mod uses it. Astra checks each author's latest release once per start and offers **Update to vX** when a new one is out.
 
-| Mod | What it does | Installed with |
-| --- | --- | --- |
-| Dispatch Life 4.3.0 | Jobs, car showrooms and a personal garage | |
-| Palmshift 0.1.1 | Buy cars from the phone, delivered | VISE 0.7.1 (script extender) |
-| Bank Balance Editor 0.1.10 | Unlocked, editable bank balance | VIper 0.3.12 (loader) |
-| Homestead 0.2.0-rc.14 | Buy and customise properties | set up by Astra, no setup app needed |
-| Real Brands 1.0.1 | Real brands on shops and signs | manual: **Download from site**, then **Install from file** |
+| Mod | What it does | Installed with | Ports |
+| --- | --- | --- | --- |
+| Dispatch Life 4.3.0 | Jobs, car showrooms and a personal garage | | all (`bin\hid.dll` on LarpCity and larp-more-better) |
+| Palmshift 0.1.1 | Buy cars from the phone, delivered | VISE 0.7.1 (script extender) | all (VISE beside `bin\larp.exe` on the larp ports) |
+| Bank Balance Editor 0.1.10 | Unlocked, editable bank balance | VIper 0.3.12 (loader) | VODKA |
+| Homestead 0.2.0-rc.14 | Buy and customise properties | set up by Astra, no setup app needed | VODKA |
+| Real Brands 1.0.1 | Real brands on shops and signs | manual: **Download from site**, then **Install from file** | all |
 
 Astra does the Homestead setup steps itself for your VODKA (program and pictures in `%LOCALAPPDATA%\Homestead`, startup file in `mods`). Purchases, homes and saves are never touched, also when you uninstall it. Homestead wants VODKA's data folder outside the game folder; start the game once with VODKA before installing it. Real Brands is hosted on a site that blocks automatic downloads, so Astra installs the file you downloaded and checks its file names.
 
 ## Online (FasterMP)
 
-When ASTRA VI installs VODKA it also downloads the latest [FasterMP](https://github.com/traidy2222/FasterMP) release (`sixm.dll`, `sixm_host.dll`, checked against the release's `SHA256SUMS.txt`). It starts switched off.
+FasterMP works on every port with a mod loader: VODKA, LarpCity and larp-more-better. When ASTRA VI installs one of them, or the first time you select one installed earlier, it downloads the latest [FasterMP](https://github.com/traidy2222/FasterMP) release (`sixm.dll`, `sixm_host.dll`, checked against the release's `SHA256SUMS.txt`) into that port. It starts switched off. On the larp ports it goes in the `mods` folder above `bin`.
 
 - **SINGLE PLAYER** (under **Play**): your normal story save, with your mods and achievements.
 - **ONLINE · FASTERMP**: free roam multiplayer. Astra moves the FasterMP DLLs into `mods`, takes the single-player mods out of the port and hides achievements (play time still counts). In game, F8 opens the server list. Switching back to **SINGLE PLAYER** restores your mods.

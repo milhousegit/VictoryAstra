@@ -12,7 +12,8 @@ INSTALLAZIONE
       la cartella: il launcher controlla la firma NVIDIA e copia le DLL nel port.
       Si puo' saltare se il port le include gia'.
    3) PORT: scegline uno (consigliato VODKA) e premi Installa; lo scarica dalla sua
-      release pubblica su GitHub (con VODKA arriva anche FasterMP, spento). Poi FINE.
+      release pubblica su GitHub (con VODKA, LarpCity e larp-more-better arriva anche
+      FasterMP, spento). Poi FINE.
 4. Il launcher compila il ponte achievement: l'avanzamento e' nel tasto GIOCA.
    Finito, GIOCA avvia il port.
 
@@ -24,7 +25,7 @@ COSA FA
 - Achievement, notizie, mod confermate con aggiornamenti, 6 lingue, controller.
 
 PORT
-- La pagina Port mostra tre port: VODKA (consigliato, quello delle mod), LarpCity
+- La pagina Port mostra tre port: VODKA (consigliato, tutte le mod), LarpCity
   e larp-more-better. Tutti i port usano gli stessi salvataggi (la cartella dati di
   VODKA): prima di avviarli Astra collega la loro cartella saves; quelli che un port
   aveva da solo restano nel suo save-backups.
@@ -34,24 +35,29 @@ PORT
   riapre.
 
 MOD
-- Apri Mod con VODKA selezionato: una scheda per ogni mod confermata.
+- Apri Mod con il port che usi: una scheda per ogni mod confermata, per quel port;
+  se una mod sul port non funziona la scheda lo dice.
   Installa scarica la release dell'autore, verifica SHA-256 e copia i file nel port;
   se la mod richiede un caricatore lo installa prima.
-  - Dispatch Life: lavori, concessionarie, garage personale.
-  - Palmshift: auto dal telefono (installa anche VISE, script extender).
-  - Bank Balance Editor: saldo in banca modificabile (installa anche VIper).
-  - Homestead: proprieta'. Astra fa da se' i passi del suo setup per il tuo VODKA;
+  - Dispatch Life: lavori, concessionarie, garage personale. Tutti i port
+    (su LarpCity e larp-more-better come bin\hid.dll).
+  - Palmshift: auto dal telefono (installa anche VISE, script extender). Tutti i port
+    (sui port larp VISE va accanto a bin\larp.exe).
+  - Bank Balance Editor: saldo in banca modificabile (installa anche VIper). Solo VODKA.
+  - Homestead: proprieta', solo VODKA. Astra fa da se' i passi del suo setup;
     acquisti, case e salvataggi non si toccano. Vuole i dati di VODKA fuori dalla
     cartella del gioco; prima avvia il gioco una volta con VODKA.
   - Real Brands: il sito blocca i download automatici. "Scarica dal sito", poi
-    "Installa dal file": Astra controlla i nomi dei file e lo installa.
+    "Installa dal file": Astra controlla i nomi dei file e lo installa. Tutti i port.
 - Disinstalla rimuove i file che Astra ha installato (se non modificati) e il pacchetto
   scaricato, e il caricatore se nessun'altra mod lo usa.
 - A ogni avvio Astra controlla l'ultima release di ogni autore: "Aggiorna a vX".
 
 ONLINE (FASTERMP)
-- Con VODKA il launcher scarica anche l'ultima release di FasterMP (sixm.dll,
-  sixm_host.dll, SHA-256 controllati), spenta.
+- FasterMP va su ogni port con caricatore di mod: VODKA, LarpCity, larp-more-better.
+  Quando installi uno di questi (o lo scegli la prima volta, se c'era gia') il launcher
+  scarica l'ultima release di FasterMP (sixm.dll, sixm_host.dll, SHA-256 controllati),
+  spenta. Sui port larp va nella cartella mods sopra bin.
 - Sotto GIOCA: SINGLE PLAYER = la tua partita, con mod e achievement.
   ONLINE - FASTERMP = free roam multiplayer: le DLL di FasterMP vanno in mods, le mod
   single player escono dal port, gli achievement sono nascosti (le ore contano). F8 apre la
