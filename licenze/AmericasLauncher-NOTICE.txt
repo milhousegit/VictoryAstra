@@ -1,0 +1,15 @@
+ASTRA VI e AmericasLauncher
+===========================
+
+La grafica 0.5 di ASTRA VI (barra laterale a gruppi, schede scure, pagina
+port con elenco e dettaglio, Stato port, Note di rilascio, aggiornamento del
+launcher, archivio e cache, port personalizzati, strumenti di build) prende
+spunto dalle funzioni di AmericasLauncher:
+
+  https://github.com/isaac-btw/AmericasLauncher  (isaac-btw e contributori)
+  Licenza: GNU General Public License v3.0 (testo in AmericasLauncher-LICENSE.txt)
+  Versione studiata: commit fe90c759e5ff4b9c35d92c93e2780669b02d2aaa (2026-12-19)
+
+ASTRA VI e' scritto in Rust (egui) ed e' anch'esso GPL-3.0-or-later.
+Nessun file di AmericasLauncher (codice C#, loghi, immagini, testi) e' copiato:
+le funzioni sono reimplementate da zero, con colori, icone e testi propri.

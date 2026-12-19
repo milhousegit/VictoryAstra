@@ -4,19 +4,32 @@ ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, download
 
 [Download ASTRA VI for Windows x64](https://github.com/milhousegit/VictoryAstra/releases/latest)
 
+## What's new in 0.5
+
+- **New look**: a grouped sidebar (Play / Library / More) and flat dark pages.
+- **Home**: Quick Play with **Play**, shader preload, the **Single player / Online · FasterMP** switch, a port update check and an achievements shortcut; recommended ports for your graphics card (NVIDIA or AMD, detected at start); play time this week, latest achievements and planned work.
+- **Port**: a list with a detail panel: install the latest or **an older release**, update, open the port's own launcher, uninstall, GitHub, folder, release notes and log.
+- **Own pages** for Achievements, Saves, Port status (PortWatch Lab milestones and scores) and Release notes.
+- **Settings**: a side list with new **Updates** (ASTRA VI updates itself from GitHub, SHA-256 checked, the old exe kept as `AstraVI.old.exe`; automatic updates optional), **Storage and cache** (space used by ports and shader caches), **Custom ports** (up to three GitHub repositories) and, in PC Setup, Git, Rust and C++ Build Tools for the achievement bridge, installable with winget in a visible window.
+- Achievements, the achievement bridge and the single player / online split work as before.
+
 ## Screenshots
 
 ### Home
 
-![ASTRA VI home with play time and achievement progress](docs/screenshots/home.png)
+![ASTRA VI home with Quick Play, recommended ports, play time and latest achievements](docs/screenshots/home.png)
 
-### Ports
+### Achievements
 
-![ASTRA VI port browser with compatibility and performance details](docs/screenshots/ports.png)
+![ASTRA VI achievements page with gamerscore and filters](docs/screenshots/achievements.png)
+
+### Port status
+
+![ASTRA VI port status with PortWatch Lab milestones and scores](docs/screenshots/ports.png)
 
 ### Settings
 
-![ASTRA VI settings for play time, shortcuts, and language](docs/screenshots/settings.png)
+![ASTRA VI settings with launcher updates](docs/screenshots/settings.png)
 
 ## Setup
 
@@ -58,7 +71,7 @@ FasterMP keeps its own free-roam slots and does not touch your story saves. To h
 
 ## Update
 
-To update an existing installation, close ASTRA VI and copy the contents of the ZIP's `AstraVI` folder into your current launcher folder. The ZIP contains the launcher, artwork, documentation and achievement catalog. Your existing settings, play time, saves, ports and downloaded mods stay in their folders.
+From 0.5, ASTRA VI can update itself: **Settings → Updates**. To update an existing installation, close ASTRA VI and copy the contents of the ZIP's `AstraVI` folder into your current launcher folder. The ZIP contains the launcher, artwork, documentation and achievement catalog. Your existing settings, play time, saves, ports and downloaded mods stay in their folders.
 
 ## Requirements
 
@@ -70,3 +83,5 @@ To update an existing installation, close ASTRA VI and copy the contents of the 
 The launcher is distributed under GPL-3.0-or-later. The matching Rust source archive is attached to each release. [Launcher license](LICENSE)
 
 Anton and Bebas Neue are distributed under the SIL Open Font License. [Font licenses](licenze/)
+
+Some 0.5 features are inspired by [AmericasLauncher](https://github.com/isaac-btw/AmericasLauncher) (GPL-3.0); they were written from scratch, no code or assets copied. [Notice](licenze/AmericasLauncher-NOTICE.txt)
