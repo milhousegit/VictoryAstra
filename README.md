@@ -6,8 +6,8 @@ ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, download
 
 ## What's new in 0.5
 
+- **0.5.1 home**: the background fills the page and blurs towards the bottom. Left: game logo, port and version, ready state (with a button when a port or launcher update is out), **Play**, preload and the **Single player / Online · FasterMP** switch. Right: two frosted panels, total play time with this week and a 7-day chart, and the latest achievements with completion.
 - **New look**: a grouped sidebar (Play / Library / More) and flat dark pages.
-- **Home**: Quick Play with **Play**, shader preload, the **Single player / Online · FasterMP** switch, a port update check and an achievements shortcut; recommended ports for your graphics card (NVIDIA or AMD, detected at start); play time this week, latest achievements and planned work.
 - **Port**: a list with a detail panel: install the latest or **an older release**, update, open the port's own launcher, uninstall, GitHub, folder, release notes and log.
 - **Own pages** for Achievements, Saves, Port status (PortWatch Lab milestones and scores) and Release notes.
 - **Settings**: a side list with new **Updates** (ASTRA VI updates itself from GitHub, SHA-256 checked, the old exe kept as `AstraVI.old.exe`; automatic updates optional), **Storage and cache** (space used by ports and shader caches), **Custom ports** (up to three GitHub repositories) and, in PC Setup, Git, Rust and C++ Build Tools for the achievement bridge, installable with winget in a visible window.
@@ -17,7 +17,7 @@ ASTRA VI is a Windows launcher for playing the Xbox Series title on PC, download
 
 ### Home
 
-![ASTRA VI home with Quick Play, recommended ports, play time and latest achievements](docs/screenshots/home.png)
+![ASTRA VI home with full-page background, Play, play time and latest achievements](docs/screenshots/home.png)
 
 ### Achievements
 
